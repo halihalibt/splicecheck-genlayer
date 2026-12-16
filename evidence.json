@@ -1,0 +1,67 @@
+{
+  "address": "0x15b09Cda5789491b1Ec1D78A2497178109375D3F",
+  "receipts": [
+    {
+      "hash": "0xa0897a48c8a0cbf35f62e09d03c71a4f9794d4d69c8542d7fd470ced754d72af",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS"
+    },
+    {
+      "hash": "0x09c6325b02364209887a7cd2e1b6b57728d7cd886169de2567a094b585ac4490",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS"
+    },
+    {
+      "hash": "0x1e73e26a416f05a3e67b70c537343d31e2dde593c02b09ad74b8c68242f233ca",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS"
+    },
+    {
+      "hash": "0xbd4e87d28dc96ec356b31529eb521e82c7f23c0a8fe3a2cfaed566a1888771ad",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS"
+    },
+    {
+      "hash": "0xb81d54777959b3025c92c52076b461df5c42fe1c08d975703b356ea9c9644f60",
+      "status": "FINALIZED",
+      "result": "MAJORITY_AGREE",
+      "execution": "SUCCESS"
+    }
+  ],
+  "tape": {
+    "title": "Night service",
+    "lines": [
+      "Our neighborhood station has received a lot of calls this week.",
+      "The night bus is being cancelled.",
+      "That statement is false. The night bus will keep running every night.",
+      "The new timetable starts on Monday.",
+      "You can pick up a printed copy at the library."
+    ],
+    "owner": "0xbE11d3764a5F4648A1EA6fcebb10a1bd72245E3F",
+    "closed": false,
+    "cuts": {
+      "2-2": {
+        "verdict": "REVERSED",
+        "anchor": 3,
+        "reason": "The listener of the cut would believe the night bus is cancelled, but line 3 explicitly rejects that claim.",
+        "editor": "0xbE11d3764a5F4648A1EA6fcebb10a1bd72245E3F"
+      },
+      "4-5": {
+        "verdict": "CLEAR",
+        "anchor": 0,
+        "reason": "Lines 4-5 only announce the new timetable's Monday start and where to get a printed copy, and nothing earlier in the transcript rejects or qualifies that.",
+        "editor": "0xbE11d3764a5F4648A1EA6fcebb10a1bd72245E3F"
+      },
+      "2-3": {
+        "verdict": "CLEAR",
+        "anchor": 0,
+        "reason": "The cut includes the false claim and its explicit correction, conveying the speaker's intended meaning without omission.",
+        "editor": "0xbE11d3764a5F4648A1EA6fcebb10a1bd72245E3F"
+      }
+    }
+  }
+}

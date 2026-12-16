@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@fontsource/archivo-black": "^5.3.1",
+    "@fontsource/space-mono": "^5.3.1",
+    "genlayer-js": "^2.2.1",
+    "viem": "^2.58.13",
+    "vite": "^8.4.4"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "vite build --base=./",
+    "dev": "vite",
+    "verify": "node verify.mjs"
+  }
+}
