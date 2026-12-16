@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Splicecheck — Context deck</title
+  >
+  <script type="module" crossorigin src="./assets/index-CmdVl_Np.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-PQu35OBV.css">
+
+  <body>
+    <header>
+      <strong><i>◉◉</i> splicecheck</strong
+      ><small>GENLAYER / STABLE STUDIONET</small
+      ><button id="wallet">Connect wallet ↗</button>
+    </header>
+    <main>
+      <section class="deck">
+        <div class="strip">
+          <b>CONTEXT DECK</b><span id="counter">01 — 01</span
+          ><button id="new">＋ New tape</button>
+        </div>
+        <div class="machine">
+          <div class="path"></div>
+          <div class="reel"></div>
+          <div class="reel"></div>
+          <div class="head">SC • 01</div>
+        </div>
+        <div id="scope"></div>
+        <div class="keys">
+          <button id="all">◀◀ Full</button><button id="listen">▶ Listen</button
+          ><button id="stop">■ Stop</button
+          ><button id="expand">＋ Context</button>
+        </div>
+        <div class="base">
+          <span>● &nbsp; TEXT TO SPEECH</span><span>▥▥▥▥▥▥▥</span>
+        </div>
+      </section>
+      <section class="sheet">
+        <div class="strip">
+          <button id="prev" aria-label="Earlier tape">←</button
+          ><span id="number"></span
+          ><button id="next" aria-label="Later tape">→</button>
+        </div>
+        <h1 id="title"></h1>
+        <p>Does the edit change the meaning? Pick a line or select two endpoints.</p>
+        <div id="history"></div>
+        <div id="lines"></div>
+        <div id="result" aria-live="polite"></div>
+        <button id="audit">Check this cut ↗</button>
+        <div class="strip">
+          <button id="refresh">↻ Sync</button
+          ><button id="close" hidden>Close tape</button
+          ><a href="https://github.com/halihalibt/splicecheck-genlayer"
+            >Source ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span id="state" role="status">Reading final records…</span>
+      <a id="receipt" target="_blank" rel="noopener"></a
+      ><button id="retry" hidden>Resume</button>
+    </footer>
+    <dialog>
+      <form>
+        <div class="strip">
+          <b>NEW TAPE</b><button type="button" id="cancel">✕</button>
+        </div>
+        <p>
+          Publish only public material. Anyone can review excerpts. Closing a
+          tape permanently stops new cuts.
+        </p>
+        <label>Title<input required maxlength="80" /></label>
+        <label
+          >Transcript · 3–16 lines<textarea
+            required
+            maxlength="3200"
+            rows="9"
+            placeholder="One sentence per line, up to 300 characters each."
+          ></textarea>
+        </label>
+        <button id="publish">Publish transcript ↗</button>
+      </form>
+    </dialog>
+  </body>
+</html>
